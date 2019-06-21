@@ -7,6 +7,7 @@ The challenge now is to find a design that fulfils the following requirements:
  * allow for emergence, maybe attributes influence skills etc.
  * low to no possibility of invalid genes
  * crossing of DNA strings of two characters to acquire new attributes/skills or improve current ones
+ * avoiding or (maybe more interestingly) a possibility of mitigating dead-end mutations like inability to move
 
 ## Ideas
 
