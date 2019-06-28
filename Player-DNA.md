@@ -9,18 +9,7 @@ The challenge now is to find a design that fulfils the following requirements:
  * crossing of DNA strings of two characters to acquire new attributes/skills or improve current ones
  * avoiding or (maybe more interestingly) a possibility of mitigating dead-end mutations like inability to move
 
-## Ideas
-
-### 1. The simple way: direct mapping from hex number to skill/attribute
-
-Pros:
- * easy to do
- * good for a first tech demo
-
-Cons:
- * limited number of DNA expressions
-
-### 2. Building blocks and inter-dependencies
+## Building blocks and inter-dependencies
 
 Group all attributes and skills into **sense**/**process**/**actuate** categories.
 
@@ -37,3 +26,42 @@ Pros:
 Cons:
  * difficult to balance
  * need to find meaningful inter-dependencies between attributes/skills of different categories
+
+### Outline
+
+#### Sensors
+
+Sensors are basically filters to what an individual can perceive from its surrounding.
+
+relevant attributes
+* range
+
+relevant actions
+* get all objects
+* get terrain
+
+#### Processor
+
+Processors build decision trees that an individual follows to find out which action to execute every turn.
+**NOTE: This would be most relevant to the AI. How can processors be useful for the player?**
+
+relevant attributes
+* tbd
+
+relevant actions
+* tbd
+
+#### Actuator
+
+Actuators allow objects to interact with their environment. They can be considered as leaves of the decision tree as well.
+
+relevant attributes:
+* velocity
+* power
+* health
+* defense
+
+relevant actions:
+* move target {self | other object} to tile
+* destroy tile
+* fix tile
