@@ -10,6 +10,6 @@ Knowledge base about biology background and game design pointers
 
 ## Game Design
 
-* A turn-based game loop, energy based turn taking actions and decoupling between core engine and user I/O [Blog](https://journal.stuffwithstuff.com/2014/07/15/a-turn-based-game-loop/)
+* A turn-based game loop, energy based turn taking actions and decoupling between core engine and user I/O - [Blog](https://journal.stuffwithstuff.com/2014/07/15/a-turn-based-game-loop/)
 
 * Roguelike Tutorial in Rust and libtcod - [Blog](https://tomassedovic.github.io/roguelike-tutorial/)
