@@ -1,4 +1,3 @@
-# Resources
 
 Knowledge base about biology background and game design pointers
 
