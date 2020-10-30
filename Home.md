@@ -8,4 +8,4 @@ This wiki serves as a knowledge base for collecting ideas and documentation for 
 - [Gameplay](wiki/Gameplay)
 
 
-[References](wiki/References)
+[Resources](wiki/Resources)
