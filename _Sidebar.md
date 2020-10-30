@@ -1,5 +1,1 @@
-Content
-
----
-
 [Home](wiki/Home)
