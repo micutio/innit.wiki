@@ -1,3 +1,3 @@
 Content
 
-[Introduction](wiki/Home)
+[Home](wiki/Home)
