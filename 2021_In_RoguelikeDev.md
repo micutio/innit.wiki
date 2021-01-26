@@ -2,9 +2,11 @@
 
 ## Innit
 
+A genetically engineered single-celled organism is injected into the patient
+
 ## 2020 Retrospective
 
-Summed up in two words, development in 2020 was all about _managing expectations_.
+Summed up in two words, development in 2020 had been all about _managing expectations_.
 The first and most important step last year was getting my mental block out of the way and resuming development at all. While the idea behind the genetics system was sound, the implementation had suffered from being too ambitious and - as a consequence - too convoluted. Add to that a month of inactivity for other reasons and there you have it, a quality roadblock.
 
 Eventually I managed to claw my way back into development, because after all I was still confident in the game concept and also thanks to feeling guilty for not posting in the _Sharing Saturday_ threads for far too long.
