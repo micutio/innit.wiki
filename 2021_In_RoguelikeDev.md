@@ -2,7 +2,9 @@
 
 ## Innit
 
-A genetically engineered single-celled organism is injected into the patient
+> A genetically engineered single-celled organism is injected into the patient. Upon encountering the first bacteria colonies of the infection the cell starts devouring. Before long the masses are threatening to overwhelm the cell and a plan is made. The cell's DNA contains remnants of an old virus. After adding receptor genes, retrieved from killed bacteria, into the mix, cell production is switched to virions. A new virus is slowly released from the cell and starts spreading among the bacteria, owing to the matching receptors from its new gene.
+
+In Innit you control the cell and help the immune system fight off foreign invaders: bacteria, viruses, cancer and more. Beware though, the immune system is an uneasy ally. After all you are a foreign body too, so you need ways to avoid high fevers and a disguise so as to not be attacked yourself.
 
 ## 2020 Retrospective
 
@@ -11,21 +13,21 @@ The first and most important step last year was getting my mental block out of t
 
 Eventually I managed to claw my way back into development, because after all I was still confident in the game concept and also thanks to feeling guilty for not posting in the _Sharing Saturday_ threads for far too long.
 
-First, the genetics system received a substantial overhaul to make converting an object's genetic trait into available actions way less messy.
+- First, the genetics system received a substantial overhaul to make converting an object's genetic trait into available actions way less messy.
 
-Second, more basic game functionality was added, e.g.: inventory.
+- Second, more basic game functionality was added, e.g.: inventory.
 
-Third, two classes of virus were added including ability to infect cells and propagate their RNA.
+- Third, two classes of virus were added including ability to infect cells and propagate their RNA.
 
-Fourth, the game changed its underlying engine from `Tcod` to `bracket-lib`.
+- Fourth, the game changed its underlying engine from `Tcod` to `bracket-lib`.
 
-Fifth, in an effort to vastly improve accessibility, the UI was enriched with complete mouse support.
+- Fifth, in an effort to vastly improve accessibility, the UI was enriched with complete mouse support.
 
 All of this was interspersed with gratuitous refactoring to keep the codebase as neat and tidy as possible.
 
 ## 2021 Outlook
 
-As much as improvements were made to engine, codebase and content in 2020, as much playtesting been criminally neglected.
+As much as improvements were made to engine, codebase and content in 2020, as much playtesting had been criminally neglected.
 This is where 2021 begins: hunting bugs and refining the control flow between all subsystems in the game.
 
 THE two big goals of 2021 are completing alpha development and creating an online presence for the game.
