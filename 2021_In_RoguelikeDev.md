@@ -4,12 +4,16 @@
 
 > A genetically engineered single-celled organism is injected into the patient. Upon encountering the first bacteria colonies of the infection the cell starts devouring. Before long the masses are threatening to overwhelm the cell and a plan is made. The cell's DNA contains remnants of an old virus. After adding receptor genes, retrieved from killed bacteria, into the mix, cell production is switched to virions. A new virus is slowly released from the cell and starts spreading among the bacteria, owing to the matching receptors from its new gene.
 
-In Innit you control the cell and help the immune system fight off foreign invaders: bacteria, viruses, cancer and more. Beware though, the immune system is an uneasy ally. After all you are a foreign body too, so you need ways to avoid high fevers and a disguise so as to not be attacked yourself.
+In Innit you control the cell and help the immune system fight off foreign invaders: bacteria, viruses, cancer and more. Careful though, after all you are a foreign organism too, so you need try and avoid being attacked yourself. The core feature of the game is that everything is alive: the player character, NPCs, most items and the game world itself. Every living being in the game carries DNA that determines their properties and available actions.
+
+It's a hobby project that I'm working on in my free time.
+
+This [gallery](https://imgur.com/a/jzRDMaq) shows the evolution of the UI thus far.
 
 ## 2020 Retrospective
 
 Summed up in two words, development in 2020 had been all about _managing expectations_.
-The first and most important step last year was getting my mental block out of the way and resuming development at all. While the idea behind the genetics system was sound, the implementation had suffered from being too ambitious and - as a consequence - too convoluted. Add to that a month of inactivity for other reasons and there you have it, a quality roadblock.
+The first and most important step last year was getting a mental block out of the way and resuming development at all. While the idea behind the genetics system was sound, the implementation had suffered from being too ambitious and - as a consequence - too convoluted. Add to that a month of inactivity for other reasons and there you have it, a quality roadblock.
 
 Eventually I managed to claw my way back into development, because after all I was still confident in the game concept and also thanks to feeling guilty for not posting in the _Sharing Saturday_ threads for far too long.
 
@@ -42,7 +46,7 @@ Targeted alpha features:
 
 - a story mode or at least intro that explains to the player who they are supposed to be and what the goal of the game is
 
-Stretch goal is localisation to further drive accessibility up the wazoo. I can implement english and german by myself.
+A stretch goal would be adding localisation to further push accessibility. I can implement english and german by myself.
 
 The online presence is to try and find people that are interested enough in Innit to give the alpha version a go. This involves creating a blog around the game as well as announcing it on my personal social media. Ideally I would find some biology-oriented reddit communities that might be interested too and could provide support for the scientific background of the game.
 
